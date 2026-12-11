@@ -13,6 +13,7 @@ This folder follows the [arc42](https://arc42.org) template. It has only the sec
 | 8. Cross-cutting concepts | [platforms.md](Windows-macOS-and-Linux), [dashboard.md](Dashboard-architecture) |
 | 9. Decisions | [Decisions](#9-decisions) |
 | CI/CD | [ci-cd.md](CI-CD) |
+| 12. Glossary | [../glossary.md](Glossary) |
 | Agents (extension point) | [../adding-an-agent.md](Adding-an-agent) |
 | Event contract | [../events.md](Events) |
 

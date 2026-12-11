@@ -22,3 +22,7 @@
 **Extend**
 
 - [Add an agent](Adding-an-agent)
+
+**Reference**
+
+- [Glossary](Glossary)

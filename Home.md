@@ -15,5 +15,6 @@ The documentation of [Session Observer](https://github.com/radekwojpl2/session-o
 | Architecture | [Event contract](Events) | `docs/events.md` |
 | Architecture | [CI/CD](CI-CD) | `docs/architecture/ci-cd.md` |
 | Extend | [Add an agent](Adding-an-agent) | `docs/adding-an-agent.md` |
+| Reference | [Glossary](Glossary) | `docs/glossary.md` |
 
 The pages are made from `docs/` on each push to `main`. To change a page, edit its source file and open a pull request.
