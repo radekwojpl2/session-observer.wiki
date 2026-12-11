@@ -8,6 +8,7 @@ Each use case gives the goal, the steps, and the views to use. View details: [fe
 | [Watch a long task](#watch-a-long-task) | Home, Overview, Route |
 | [Find improvements](#find-improvements) | Analyze, Overview, Context |
 | [Compare models and agents](#compare-models-and-agents) | Compare, Usage |
+| [Monitor cost across agents](#monitor-cost-across-agents) | Usage |
 | [Work with many agents](#work-with-many-agents) | Home, Focus, notifications |
 
 ## Learn how an agent works
@@ -120,6 +121,40 @@ flowchart LR
 - Compare shows the results side by side. It does not give a score.
 
 ![Compare](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/compare.jpg)
+
+## Monitor cost across agents
+
+**Goal:** see what each agent, model and project costs, and find the sessions that cost the most.
+
+```mermaid
+flowchart LR
+  u["Usage<br/>30 days, Cost"] --> a["Group by Agent<br/>share of each agent"]
+  a --> m["Group by Model<br/>which model drives it"]
+  m --> p["Group by Project<br/>which project"]
+  p --> s["Sessions that<br/>cost the most"]
+  s -->|click| o["Overview<br/>of the session"]
+  o --> an["Analyze<br/>find savings"]
+```
+
+| Question | Do |
+| --- | --- |
+| Which agent costs the most? | Usage → 30 days → Agent → Cost. Read **By agent**. |
+| On which days? | Read **Cost per day**. Hover a day for the cost of each agent. |
+| Which model or project? | Group by **Model** or **Project**. |
+| Which sessions? | **Sessions that cost the most**. Click one to open it. |
+| How do two agents compare on one task? | [Compare models and agents](#compare-models-and-agents) |
+| Free or subscription models? | Measure **Tokens** in place of **Cost**. |
+
+| Rule | Effect |
+| --- | --- |
+| Cost is an estimate at API prices. | A subscription pays differently. The estimate still compares agents fairly. |
+| OpenCode reports its own cost. | Usage shows that figure as it is. |
+| A model has no known price. | Its steps are left out. The total is marked **\***. |
+| You want your own prices. | Add them in `prices.json` in the data folder: [guide.md](Guide#cost-estimates). |
+| Days use your time zone. | The view shows the zone under its title. |
+| Older days are not loaded at start. | Click **Load sessions before …** to add them. |
+
+![Usage](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/usage.jpg)
 
 ## Work with many agents
 

@@ -5,7 +5,7 @@ The numbers in each table are the numbers in its screenshot. How to use each vie
 | View | Shows | Scope |
 | --- | --- | --- |
 | [Home](#home) | What needs you, live agent windows, reports | All sessions |
-| [Usage](#usage) | Cost and tokens for each day | All sessions |
+| [Usage](#usage) | Cost and tokens for each day, by agent, model and project | All sessions |
 | [Compare](#compare) | Up to 3 sessions side by side | Sessions you pick |
 | [Overview](#overview) | Totals, turns, context, activity, files | One session or all |
 | [Route](#route) | A turn as a line of stops | One session or all |
@@ -89,7 +89,20 @@ The numbers in each table are the numbers in its screenshot. How to use each vie
 
 ## Usage
 
-Shows cost and tokens for each day, by agent, model and project.
+![Usage](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/usage.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Controls | Period: 7, 14, 30 or 90 days. Group by agent, model or project. Measure cost or tokens. |
+| 2 | Totals | Estimated cost, cost per active day, tokens, model steps, prompts, sessions, busiest day. |
+| 3 | Cost per day | One stacked bar for each day, one colour for each agent. Hover a day to see its numbers. |
+| 4 | By agent | The cost of each agent and its share. |
+| 5 | By model | The cost of each model and its share. |
+| 6 | By project | The cost of each project and its share. |
+
+Below the lists: the sessions that cost the most. Click one to open its Overview.
+
+Cost is an estimate at API prices. Rules and your own prices: [guide.md](Guide#cost-estimates).
 
 ## Analyze
 

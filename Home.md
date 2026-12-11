@@ -13,6 +13,7 @@ The documentation of [Session Observer](https://github.com/radekwojpl2/session-o
 | Architecture | [Dashboard](Dashboard-architecture) | `docs/architecture/dashboard.md` |
 | Architecture | [Windows, macOS, Linux](Windows-macOS-and-Linux) | `docs/architecture/platforms.md` |
 | Architecture | [Event contract](Events) | `docs/events.md` |
+| Architecture | [CI/CD](CI-CD) | `docs/architecture/ci-cd.md` |
 | Extend | [Add an agent](Adding-an-agent) | `docs/adding-an-agent.md` |
 
 The pages are made from `docs/` on each push to `main`. To change a page, edit its source file and open a pull request.

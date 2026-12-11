@@ -17,6 +17,7 @@
 - [Dashboard](Dashboard-architecture)
 - [Windows, macOS, Linux](Windows-macOS-and-Linux)
 - [Event contract](Events)
+- [CI/CD](CI-CD)
 
 **Extend**
 

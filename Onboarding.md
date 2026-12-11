@@ -124,7 +124,7 @@ flowchart LR
   m --> rp[release-please<br/>release + npm]
 ```
 
-Proofs: real sessions, with annotations. Details: [CONTRIBUTING.md](https://github.com/radekwojpl2/session-observer/blob/main/CONTRIBUTING.md#proofs).
+Proofs: real sessions, with annotations. Details: [CONTRIBUTING.md](https://github.com/radekwojpl2/session-observer/blob/main/CONTRIBUTING.md#proofs). Workflows: [architecture/ci-cd.md](CI-CD).
 
 ## Publish a dev build
 
