@@ -1,1 +1,16 @@
-Welcome to the session-observer wiki!
+# Session Observer wiki
+
+The documentation of [Session Observer](https://github.com/radekwojpl2/session-observer). New here: start with [Onboarding](Onboarding).
+
+| Group | Page | Source |
+| --- | --- | --- |
+| Start | [Onboarding](Onboarding) | `docs/onboarding.md` |
+| Use | [Guide](Guide) | `docs/guide.md` |
+| Use | [Export](Export) | `docs/export.md` |
+| Architecture | [Architecture (arc42)](Architecture) | `docs/architecture/README.md` |
+| Architecture | [Dashboard](Dashboard-architecture) | `docs/architecture/dashboard.md` |
+| Architecture | [Windows, macOS, Linux](Windows-macOS-and-Linux) | `docs/architecture/platforms.md` |
+| Architecture | [Event contract](Events) | `docs/events.md` |
+| Extend | [Add an agent](Adding-an-agent) | `docs/adding-an-agent.md` |
+
+The pages are made from `docs/` on each push to `main`. To change a page, edit its source file and open a pull request.
