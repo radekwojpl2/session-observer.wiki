@@ -7,6 +7,7 @@
 **Use**
 
 - [Features](Features)
+- [Use cases](Use-cases)
 - [Guide](Guide)
 - [Export](Export)
 

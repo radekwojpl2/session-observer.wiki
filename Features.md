@@ -1,6 +1,6 @@
 # Features
 
-The numbers in each table are the numbers in its screenshot. How to use each view: [guide.md](Guide#use).
+The numbers in each table are the numbers in its screenshot. How to use each view: [guide.md](Guide#use). What to use them for: [use-cases.md](Use-cases).
 
 | View | Shows | Scope |
 | --- | --- | --- |
