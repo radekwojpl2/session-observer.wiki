@@ -65,6 +65,10 @@ flowchart TD
 
 ## Focus, pictures and text
 
+Home uses these functions in its Running section: a live picture (mark 2), or the terminal text (mark 3). A click calls Focus.
+
+![Running agents on Home](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/home.jpg)
+
 ### Find the agent process
 
 The hook runs this one time, at `SessionStart`. The event keeps `pid` and `pidStarted`.

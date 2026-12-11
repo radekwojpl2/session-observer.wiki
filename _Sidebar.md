@@ -6,6 +6,7 @@
 
 **Use**
 
+- [Features](Features)
 - [Guide](Guide)
 - [Export](Export)
 

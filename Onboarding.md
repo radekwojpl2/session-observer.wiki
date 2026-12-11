@@ -32,6 +32,8 @@ There is no `npm install`. The project has no dependencies and no build step.
 
 Use port 4778. The installed plugin uses port 4777. Do not stop it.
 
+What each view shows: [features.md](Features).
+
 PowerShell: `$env:OBSERVER_PORT=4778; node server/server.js`
 
 ### 3. Run the checks
@@ -72,7 +74,7 @@ flowchart TB
 
 | # | File | You learn |
 | --- | --- | --- |
-| 1 | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md) | What the user sees |
+| 1 | [features.md](Features) | What the user sees, with screenshots |
 | 2 | [architecture/README.md](Architecture) | Goals, context, building blocks |
 | 3 | `scripts/hook.js` | How an event gets into the log |
 | 4 | `server/server.js` | Server start and timers |

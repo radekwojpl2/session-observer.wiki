@@ -82,6 +82,21 @@ The source of truth is `server/lib/features/web/routes.js`. To add a URL, add it
 
 ## Page
 
+### Page regions
+
+![Page regions](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/overview.jpg)
+
+| Region | Code | Render part |
+| --- | --- | --- |
+| Header: views, Freeze, Settings | `app/header.js`, `app/views.js` | `header` |
+| Filter bar: Range, Order, Search, Filters | `features/filters/` | — |
+| Left column: sessions | `features/sessions/` | `sessions` |
+| Middle: the view | `features/<view>/` (here `features/overview/`) | `mid`, `map` |
+| Event type chips (bottom) | `features/filters/render.js` | `cats` |
+| Right column: Details panel | `features/details/` | `detail` |
+
+All views and their numbered parts: [../features.md](Features).
+
 ### Script layers
 
 ```mermaid

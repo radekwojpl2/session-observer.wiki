@@ -1,0 +1,115 @@
+# Features
+
+The numbers in each table are the numbers in its screenshot. How to use each view: [guide.md](Guide#use).
+
+| View | Shows | Scope |
+| --- | --- | --- |
+| [Home](#home) | What needs you, live agent windows, reports | All sessions |
+| [Usage](#usage) | Cost and tokens for each day | All sessions |
+| [Compare](#compare) | Up to 3 sessions side by side | Sessions you pick |
+| [Overview](#overview) | Totals, turns, context, activity, files | One session or all |
+| [Route](#route) | A turn as a line of stops | One session or all |
+| [Chat](#chat) | The conversation | One session or all |
+| [Context](#context) | What fills the context window | One session |
+| [Analyze](#analyze) | An agent reviews the session | One session |
+
+## Home
+
+![Home](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/home.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | What needs you | Lists sessions that wait for you: a permission, a question, or an MCP server that asks for input. |
+| 2 | Running | Shows a live picture of each running agent window. Click it to bring the window to the front (Windows and macOS). |
+| 3 | Picture or Text | Shows the window picture, or the text in its terminal. |
+| 4 | Reports from agents | Lists the reports that agents sent back from Analyze. |
+| 5 | Sessions | Lists the sessions of all agents. |
+
+## Overview
+
+![Overview](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/overview.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Totals | Turns, tool calls, model steps, subagents, problems, duration, context, tokens, estimated cost. |
+| 2 | Turns | One bar for each turn. The height is the duration. ✕ marks a turn with problems. Click a bar to open the turn. |
+| 3 | Context | Context use over time, with the window size and the compaction limit. |
+| 4 | Activity by group | Model, shell, files, you, browser, context, git and more. Click a group to filter. |
+| 5 | Files | The files that the agent read and changed most. |
+| 6 | Details panel | The open turn: prompt, reply, and each event. |
+
+## Route
+
+![Route](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/route.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Prompt | Your prompt starts the turn. |
+| 2 | Parallel subagents | Each subagent gets a branch of the line. |
+| 3 | Subagent tool calls | The tool calls of each subagent are on its own branch. |
+| 4 | Turn steps | Go to the previous or next turn, or back to the latest. |
+| 5 | Stop details | Click a stop to see its input and output. |
+
+## Chat
+
+![Chat](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/chat.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Prompt | Your message. |
+| 2 | Reply | The agent's reply. |
+| 3 | Tool calls | One chip for each call. Click a chip for its input and output. |
+| 4 | Thinking | The thinking text, if the agent records it. |
+| 5 | Subagents | The subagents that the turn started. |
+| 6 | Events | Each event of the turn. |
+
+## Context
+
+![Context](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/context.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Context window | One cell for each part of the window. The colour is the category. |
+| 2 | Tokens by category | System prompt, tools, MCP, memory, skills, messages, free space. Click a category to see it. |
+| 3 | What fills it | System prompt, tool definitions, instructions, skills, subagent types. |
+| 4 | Range | The whole session, or only since the last compaction. |
+| 5 | Context now | The current size and the change from the last step. |
+
+## Compare
+
+![Compare](https://raw.githubusercontent.com/wiki/radekwojpl2/session-observer/images/compare.jpg)
+
+| # | Feature | Does |
+| --- | --- | --- |
+| 1 | Sessions | Up to 3 sessions, from any agent. |
+| 2 | Baseline | Session A. The other sessions are compared with it. |
+| 3 | Tabs | Summary, answers and steps. |
+| 4 | Amber edge | A setting that is not the same as in A. |
+| 5 | Change from A | Green is better. Red is worse. |
+
+## Usage
+
+Shows cost and tokens for each day, by agent, model and project.
+
+## Analyze
+
+Gives one session to an agent you choose. The agent reads the session as JSON ([export.md](Export)) and sends a report back. The report shows in Analyze and on Home.
+
+## Other features
+
+| Feature | Does | More |
+| --- | --- | --- |
+| Focus | Brings the window of an agent to the front. | [Windows, macOS, Linux](Windows-macOS-and-Linux) |
+| Pin | Keeps a session when old days are deleted. | [guide.md](Guide#storage) |
+| Freeze | Stops live updates. New events wait. | — |
+| Filters | Range, order, search, agent, tool group, problems only. | — |
+| Desktop notifications | Tells you when a session needs you. Optional: when a turn ends. | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md#desktop-notifications) |
+| Keyboard shortcuts | Keys 1–8 open the views. `?` shows all keys. | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md#keyboard-shortcuts) |
+| Languages | 10 languages. | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md#languages) |
+| Storage | Deletes the days before a date. | [guide.md](Guide#storage) |
+| Export | One session as JSON for an agent. | [export.md](Export) |
+| Dev channel | Shows **dev** and a link when a newer dev build is out. | [onboarding.md](Onboarding#publish-a-dev-build) |
+
+---
+
+_This page is made from [docs/features.md](https://github.com/radekwojpl2/session-observer/blob/main/docs/features.md). Edit that file, not the wiki._

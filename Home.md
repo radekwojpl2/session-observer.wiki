@@ -5,6 +5,7 @@ The documentation of [Session Observer](https://github.com/radekwojpl2/session-o
 | Group | Page | Source |
 | --- | --- | --- |
 | Start | [Onboarding](Onboarding) | `docs/onboarding.md` |
+| Use | [Features](Features) | `docs/features.md` |
 | Use | [Guide](Guide) | `docs/guide.md` |
 | Use | [Export](Export) | `docs/export.md` |
 | Architecture | [Architecture (arc42)](Architecture) | `docs/architecture/README.md` |
