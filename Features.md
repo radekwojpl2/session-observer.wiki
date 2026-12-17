@@ -125,6 +125,8 @@ Gives one session to an agent you choose. The agent reads the session as JSON ([
 | Keyboard shortcuts | Keys 1–8 open the views. `?` shows all keys. | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md#keyboard-shortcuts) |
 | Languages | 10 languages. | [README.md](https://github.com/radekwojpl2/session-observer/blob/main/README.md#languages) |
 | Storage | Deletes the days before a date. | [guide.md](Guide#storage) |
+| Summaries from a model | Optional. A local or cloud model says what each session does: what the agent does now while a turn runs, what it got done (or why it stopped) once the turn ends, and a short name for each turn on the Route and the Overview. | [guide.md](Guide#summaries-from-a-model) |
+| Topics from a model | Optional, with the model on. Each session gets 1 or 2 of 10 built-in tags (feature, bug fix, refactor, tests, review, planning, docs, ci & deploy, maintenance, research). Usage → Topic shows a radar of what you work on against the period before. You can change a session's tags on its Overview. | [guide.md](Guide#topics-from-a-model) |
 | Export | One session as JSON for an agent. | [export.md](Export) |
 | Dev channel | Shows **dev** and a link when a newer dev build is out. | [onboarding.md](Onboarding#publish-a-dev-build) |
 
