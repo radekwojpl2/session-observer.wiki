@@ -9,6 +9,7 @@
 - [Features](Features)
 - [Use cases](Use-cases)
 - [Guide](Guide)
+- [How Changes works](Changes)
 - [Export](Export)
 
 **Architecture**
