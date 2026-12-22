@@ -7,6 +7,7 @@ The numbers in each table are the numbers in its screenshot. How to use each vie
 | [Home](#home) | What needs you, running agents, reports, when each session ran | All sessions |
 | [Usage](#usage) | Cost and tokens for each day, by agent, model and project | All sessions |
 | [Compare](#compare) | Up to 3 sessions side by side | Sessions you pick |
+| [Left behind](#left-behind) | Programs, worktrees, packages and folders that agents left on this machine | All sessions |
 | [Overview](#overview) | Totals, turns, context, activity, git, files | One session or all |
 | [Route](#route) | A turn as a line of stops | One session or all |
 | [Chat](#chat) | The conversation | One session or all |
@@ -47,6 +48,45 @@ The **Git** card lists each commit that the session's `git commit` calls made (s
 each PR that `gh pr create`, `gh pr view` or `gh pr merge` printed. Click a row to open the turn that made it; click a
 PR number to open the PR. The server finds the commits in the repository's reflogs (`git reflog`), so `git commit -q`
 works too. It only reads the repository.
+
+The **Processes** card shows the agent and each program it started that runs now: npm, a dev server, a test run, an MCP
+server. It has the process id, CPU (% of one core), memory and start of each. After the agent stops, it shows the programs
+that are left running. It works on Windows, macOS and Linux, and reads the processes only while the card is open, and for the
+badge: once after an agent stops, and every 10 minutes while the badge shows. A session that left programs running has a ⚠
+badge with their number in the sessions list and on Home. A shell
+around a program is listed but not counted. It does not show Docker containers, nor the main dashboard's own server (port
+4777), which is meant to stay; a dev dashboard on another port is shown. It stops nothing.
+
+The **Left behind** card shows what a session left on disk. A session that left nothing has no card. It shows:
+
+- The scratchpad folder of a Claude Code session: its path, the number of files, their size, the last change and the 5
+  largest entries. It does not follow links, and stops counting at 100,000 files.
+- Git worktrees that the session made with `git worktree add`, has in its scratchpad, or worked in last. Changed files, and
+  commits that are not pushed, are in a warning colour: they are in no other place.
+- Files that the session wrote with its file tool and that git shows as untracked. Files that a shell command made are not
+  found.
+
+- Global packages that the session installed and that are still installed, with the command to uninstall each. **Copy** copies
+  it; **Keep** hides the package. The confidence compares the time of the installation with the command: **High**, less than 30
+  minutes after it; **Medium**, less than 24 hours. A package installed later, or before, is probably yours: only Storage
+  shows it, with **Show all**. npm, bun, pip, pipx, uv, cargo, dotnet, winget, scoop and brew are read.
+
+The server reads them when you open the Overview, and about once a minute while it is open. The [Left behind](#left-behind) page has what
+all sessions left.
+
+## Left behind
+
+What agents left on this machine, the most urgent first. Open it in the sidebar, or press **b**.
+
+| Section | Shows |
+| --- | --- |
+| Still running | The programs that the loaded sessions left running after their agent stopped, with CPU, memory and start. |
+| Worktrees | The git worktrees that the loaded sessions left. The ones with changed files or commits not pushed are first. |
+| Packages left installed | The global packages that agents installed, from every session in the log. **Copy** copies the uninstall command, **Keep** hides a package. **Show all** lists the ones you keep and the ones that are probably yours. |
+| Scratchpads | The scratchpad folders of the loaded sessions, the largest first. |
+
+The name of a session opens it; a session that is not loaded is loaded first. The page reads when you open it, and with **Check again**. It
+stops no program, deletes nothing and removes no package.
 
 ## Route
 

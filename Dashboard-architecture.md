@@ -54,6 +54,8 @@ flowchart LR
 | `/api/export` | `export/` |
 | `/api/analyses`, `/api/sessions/<id>/analyses` | `analyses/` |
 | `POST /api/sessions/<id>/explain` | `explanations/` |
+| `/api/sessions/<id>/left-behind`, `/api/storage/left-behind`, each also with `/packages`; `PUT` and `DELETE …/packages/<id>/keep` | `left-behind/` |
+| `/api/sessions/<id>/processes`, `/api/processes/left-running` | `processes/` ([how it works](Windows-macOS-and-Linux#programs-of-a-session)) |
 | `/api/usage` | `usage/` |
 | `/api/storage`, `POST /api/storage/delete-before` | `storage/` |
 | `/api/update` | `updates/` |
@@ -66,7 +68,7 @@ The source of truth is `server/lib/features/web/routes.js`. To add a URL, add it
 | --- | --- |
 | 400 ms | Read new lines of the session logs (`event-log`). |
 | 2 s | Read transcripts of busy sessions. |
-| 10 s | Check that agent processes still run (Focus button). |
+| 10 s | Check that agent processes still run (Focus button). Once after an agent stops, read what it left running (badge), and again every 10 minutes while the badge shows. |
 | 15 s | Ping the SSE clients. |
 | 24 h | Delete old days (`OBSERVER_KEEP_DAYS`). |
 
@@ -136,7 +138,7 @@ flowchart TB
 | `app/main.js` calls each `init…Controls()`. | Review |
 | All scripts share one global scope. Names must be unique. | Browser error at load |
 
-A view is drawn again as one HTML string when something in it changed (`drawView` in `app/views.js`). Home is updated in place (`building-blocks/update-html.js`): an element that is still there stays the same element, so its hover and its focus stay. In Home's HTML, give each item of a list a `data-item` (not `data-key`, which names a turn: a click on one selects it), and an element that a script fills in `data-live`.
+A view is drawn again as one HTML string when something in it changed (`drawView` in `app/views.js`). Home and Left behind are updated in place (`building-blocks/update-html.js`): an element that is still there stays the same element, so its hover and its focus stay. In Home's HTML, give each item of a list a `data-item` (not `data-key`, which names a turn: a click on one selects it), and an element that a script fills in `data-live`.
 
 ### Features
 
@@ -145,6 +147,7 @@ A view is drawn again as one HTML string when something in it changed (`drawView
 | `home`, `mission-control` | Home view, live agent windows |
 | `usage` | Usage view |
 | `compare` | Compare view |
+| `left-behind` | Left behind view, and its card on the Overview |
 | `overview` | Overview view |
 | `route` | Route view |
 | `chat` | Chat view |
